@@ -12,4 +12,5 @@
 - [Deployment da aplicação](DEPLOYMENT)
 - [Graphify — grafo de conhecimento](GRAPHIFY)
 - [Guia de Desenvolvimento](DEVELOPMENT)
+- [Observabilidade](OBSERVABILITY)
 - [Regras de Fronteira (Domain Rules)](DOMAIN_RULES)
