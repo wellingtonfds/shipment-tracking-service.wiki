@@ -6,6 +6,7 @@
 - [Collection Postman — Customers, Tracking e Histórico](POSTMAN_TESTS)
 - [Convenções de API](API_CONVENTIONS)
 - [Definição de Negócio — Tracking (cargas e movimentações)](TRACKING_DEFINITION)
+- [Deployment da aplicação](DEPLOYMENT)
 - [Graphify — grafo de conhecimento](GRAPHIFY)
 - [Guia de Desenvolvimento](DEVELOPMENT)
 - [Regras de Fronteira (Domain Rules)](DOMAIN_RULES)
