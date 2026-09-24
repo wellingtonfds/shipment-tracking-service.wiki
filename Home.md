@@ -3,6 +3,7 @@
 > **Página gerada automaticamente.** A fonte de verdade é o [diretório `docs/`](https://github.com/wellingtonfds/shipment-tracking-service/tree/main/docs) na branch `main`. Edições diretas na Wiki serão substituídas.
 
 - [Definição do Projeto — src-backend](PROJECT_DEFINITION)
+- [ADR-0003 — Clean Architecture com DDD tático](adr-0003)
 - [ADR-001 — Adoção do Prisma ORM para Arquitetura Multi-tenant com NestJS e SQL Server](adr-0001)
 - [ADR-002 — Adoção do BullMQ para processamento assíncrono](adr-0002)
 - [Arquitetura](ARCHITECTURE)
